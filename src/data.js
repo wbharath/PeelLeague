@@ -5,7 +5,7 @@ export const league = {
   season: '2027',
   seasonStart: '2027-05-03T10:00:00-04:00',
   seasonOpening: 'May 3rd, 2027',
-  email: 'stallionscricclub@gmail.com',
+  email: 'spl@superpeelleague.ca',
   phones: ['+1 (647) 572-1976', '+1 (647) 936-8940', '+1 (647) 609-8341'],
   location: 'Brampton · Mississauga · GTA',
   registerUrl: '#contact',
